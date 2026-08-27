@@ -1,0 +1,6 @@
+{
+  "name": "One Stop — Camera & Gear Store",
+  "description": "Digital storefront and gear advisor for One Stop, Bhubaneswar's premier photography & filmmaking equipment store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
